@@ -2,13 +2,20 @@
 
 **Maandag 22 november**
 
-text
+- Eerste react app
+- Components aangemaakt
+- Npm versie gedoe opgelost tussen laptop en pc
+
 
 ***
 
 **Dinsdag 23 november**
 
-[link](https://www.geeksforgeeks.org/how-to-fetch-data-from-an-api-in-reactjs/)
+- fetchen van api eerst in class component
+- fetchen van api in function component met usestate en useeffect hooks
+
+[nog een link](https://designcode.io/react-hooks-handbook-fetch-data-from-an-api)
+
 
 ***
 
