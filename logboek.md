@@ -8,6 +8,8 @@ text
 
 **Dinsdag 23 november**
 
+[link](https://www.geeksforgeeks.org/how-to-fetch-data-from-an-api-in-reactjs/)
+
 ***
 
 **Woensdag 24 november**
