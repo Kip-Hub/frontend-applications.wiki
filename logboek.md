@@ -2,6 +2,7 @@
 
 **Maandag 22 november**
 
+- intro college over reactjs
 - Eerste react app
 - Components aangemaakt
 - Npm versie gedoe opgelost tussen laptop en pc
@@ -11,6 +12,7 @@
 
 **Dinsdag 23 november**
 
+- college over gebruik van data in react
 - fetchen van api eerst in class component
 - fetchen van api in function component met usestate en useeffect hooks
 
@@ -20,6 +22,9 @@
 ***
 
 **Woensdag 24 november**
+
+College over Three.js
+Lopen prutsen met D3 in react js voorbeeld van Angelo
 
 ***
 
