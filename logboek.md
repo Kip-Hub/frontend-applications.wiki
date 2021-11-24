@@ -23,8 +23,9 @@
 
 **Woensdag 24 november**
 
-College over Three.js
-Lopen prutsen met D3 in react js voorbeeld van Angelo
+* College over Three.js
+* Lopen prutsen met D3 in react js voorbeeld van Angelo
+* Fetchen nogmaals aangepast
 
 ***
 
