@@ -31,6 +31,9 @@
 
 **Donderdag 25 november**
 
+* Nagedacht over wat ik wil toevoegen aan visualisatie (mocht ik die uberhaupt werkend krijgen in react)
+* promise verwerkt in fetch functie
+
 ***
 
 **Vrijdag 26 november**
