@@ -125,6 +125,7 @@ Vandaag had ik een afspraak bij de tandarts, dus ik heb helaas het college over 
 **Vrijdag 26 november**
 
 * College over error handling en debuggen in react + typescript
+* Async Json && fix
 
 ***
 
