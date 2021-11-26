@@ -2,15 +2,40 @@
 
 **Maandag 22 november**
 
-- intro college over reactjs
-- Eerste react app
-- Components aangemaakt
-- Npm versie gedoe opgelost tussen laptop en pc
+Het laatste vak van de tech track begon met een introductiecollege over frameworks, waar ze voor dienen, en wat de voordelen zijn van het gebruik ervan. Tijdens dit vak is het de bedoeling dat we een visualisatie maken, of uitbreiden in in react. Voor mij helemaal nieuw.
 
+Mijn eerste react app heb ik opgezet met de volgende code
+
+```
+npx create-react app [naam]
+```
+
+Daarna heb ik met toch redelijk wat moeite de connectie met git gemaakt, en de bestanden naar mijn repository gepusht. Vervolgens ben ik begonnen met het maken van simpele components, om daar een beetje mee te oefenen.
+
+```js
+// header component
+const Header = () => {
+
+    return (
+      <header>
+        <h1> Header component </h1>
+      </header>
+    )
+}
+
+export default Header
+
+// inladen van component in app.js
+<Header></Header>
+```
+
+'s avonds kwam ik erachter dat ik hetgeen wat ik naar git had gepushed vanaf mijn laptop, thuis niet op mijn pc kon gebruiken omdat er een conflict was tussen verschillende NPM versies. Dit probeerde ik 'even' op te lossen door de verouderde versie van NPM te vervangen met een nieuwe, maar dit lukte totaal niet. Uiteindelijk moest ik de inmiddels corrupte versie van NPM handmatig verwijderen en opnieuw installeren, iets wat achteraf toch wat meer tijd kostte dan ik had gehoopt.
 
 ***
 
 **Dinsdag 23 november**
+
+
 
 - college over gebruik van data in react
 - fetchen van api eerst in class component
