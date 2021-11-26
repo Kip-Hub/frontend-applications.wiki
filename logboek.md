@@ -35,26 +35,87 @@ export default Header
 
 **Dinsdag 23 november**
 
+Vannochtend hadden we een eerste live demo van Angelo, over het gebruik van data in react, en een korte uitleg over hooks als useEffect en useState om de state van je variabele te veranderen (ipv de value te reassignen).
 
+Vervolgens ben ik aan de slag gegaan met het fetchen van de data uit de API waar ik  voor heb gekozen. Online heb ik wat voorbeelden gevonden die ik heb gebruikt. 
 
-- college over gebruik van data in react
-- fetchen van api eerst in class component
-- fetchen van api in function component met usestate en useeffect hooks
+```js
 
-[nog een link](https://designcode.io/react-hooks-handbook-fetch-data-from-an-api)
+class App extends React.Component {
 
+  // Constructor 
+  constructor(props) {
+      super(props);
+
+      this.state = {
+          items: [],
+ 
+         DataisLoaded: false
+      };
+  }
+
+  componentDidMount() {
+      fetch(
+      "https://api.tvmaze.com/shows/169/episodes")
+          .then((res) => res.json())
+          .then((json) => {
+              this.setState({
+                  items: json,
+                  DataisLoaded: true
+              });
+          })
+  }
+```
+Achteraf kwam ik erachter dat het gebruik van class components niet meer erg gebruikelijk is, de code die ik had gevonden was dus redelijk deprecated en zou herschreven moeten worden.
 
 ***
 
 **Woensdag 24 november**
 
-* College over Three.js
-* Lopen prutsen met D3 in react js voorbeeld van Angelo
-* Fetchen nogmaals aangepast
+Vannochtend hadden we een kort college over hoe je de D3 library kunt gebruiken in React. Daarna hadden we nog een andere talk over de mogelijkheden van 3D animatie in de browser met Three.js (die eigenlijk bedoeld was voor FDND studenten). De talk over Three.js vond ik enorm interessant, en ik denk dat ik me hier nog wel eens in ga verdiepen. Maar voor dit project is het denk ik een stapje te ver. 
+
+```js
+export const FetchData = () => {
+
+    const [name, setName] = useState(null);
+
+    useEffect(() => {
+        const url = "https://api.tvmaze.com/shows/169/episodes";
+
+        const fetchData = async () => {
+            try {
+                const response = await fetch(url);
+                const json = await response.json();
+                console.log(json);
+                setName(json[1].name);
+            } catch (error) {
+                console.log("error", error);
+            }
+        };
+
+        fetchData();
+    }, []);
+
+    return (
+        <header className="App-header">
+            <h1>{name}</h1>
+        </header>       
+    );
+};
+
+export default FetchData;
+
+```
+
+Ook heb ik het D3 voorbeeld van Angelo werkend gekregen in mijn project. De volgende stap is dus om de lokale data te vervangen met de data die ik uit de API krijg, en aan de hand van die data de chart te tekenen. 
+
+[linkje van de gevonden tutorial](https://designcode.io/react-hooks-handbook-fetch-data-from-an-api)
 
 ***
 
 **Donderdag 25 november**
+
+Vandaag had ik een afspraak bij de tandarts, dus ik heb helaas het college over gemist. 
 
 * Nagedacht over wat ik wil toevoegen aan visualisatie (mocht ik die uberhaupt werkend krijgen in react)
 * promise verwerkt in fetch functie
@@ -62,6 +123,8 @@ export default Header
 ***
 
 **Vrijdag 26 november**
+
+* College over error handling en debuggen in react + typescript
 
 ***
 
