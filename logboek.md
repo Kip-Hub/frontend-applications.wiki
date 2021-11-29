@@ -151,3 +151,5 @@ Vandaag had ik een afspraak bij de tandarts, dus ik heb helaas het college over 
 ***
 
 **Vrijdag 3 december**
+
+👀
