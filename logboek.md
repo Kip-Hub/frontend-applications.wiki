@@ -133,6 +133,9 @@ Vandaag had ik een afspraak bij de tandarts, dus ik heb helaas het college over 
 
 **Maandag 29 november**
 
+* Tooltip toegevoegd
+* colorscale gefixed
+
 ***
 
 **Dinsdag 30 november**
