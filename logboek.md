@@ -134,7 +134,7 @@ Vandaag had ik een afspraak bij de tandarts, dus ik heb helaas het college over 
 **Maandag 29 november**
 
 * Tooltip toegevoegd
-* colorscale gefixed
+* colorscale gefixed naar aanleiding van de feedback van Suwi tijdens het vorige vak
 
 ***
 
