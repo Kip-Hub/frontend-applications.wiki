@@ -135,6 +135,7 @@ Vandaag had ik een afspraak bij de tandarts, dus ik heb helaas het college over 
 
 * Tooltip toegevoegd
 * colorscale gefixed naar aanleiding van de feedback van Suwi tijdens het vorige vak
+* Build op vercel gezet
 
 ***
 
