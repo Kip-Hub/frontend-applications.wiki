@@ -135,11 +135,14 @@ Vandaag had ik een afspraak bij de tandarts, dus ik heb helaas het college over 
 
 * Tooltip toegevoegd
 * colorscale gefixed naar aanleiding van de feedback van Suwi tijdens het vorige vak
-* Build op vercel gezet
+* gedeployed op vercel
 
 ***
 
 **Dinsdag 30 november**
+
+* filter gefixed (niet op de manier die Angelo aanraadde)
+* feedback gegeven en ontvangen van Merlijn
 
 ***
 
