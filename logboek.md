@@ -150,7 +150,6 @@ Vandaag had ik een afspraak bij de tandarts, dus ik heb helaas het college over 
 
 * college over performance
 * episode details gedeelte toegevoegd als uitbreiding
-* routing toegevoegd
 
 ***
 
