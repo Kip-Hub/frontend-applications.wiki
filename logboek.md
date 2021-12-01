@@ -148,6 +148,9 @@ Vandaag had ik een afspraak bij de tandarts, dus ik heb helaas het college over 
 
 **Woensdag 1 december**
 
+* college over performance
+* episode details gedeelte gemaakt als toevoeging
+
 ***
 
 **Donderdag 2 december**
