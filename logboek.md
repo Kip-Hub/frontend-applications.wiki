@@ -285,8 +285,7 @@ const episodeDetails = (d, data) => {
 
 **Donderdag 2 december**
 
-* documentatie gemaakt
-* router toegevoegd
+Aangezien vandaag om 15:00 de deadline is voor het inleveren, heb ik vandaag mijn tijd besteed aan het maken van mijn documentatie. Vooral het vullen van deze wiki viel me dit vak toch zwaar, en had nog wat aandacht nodig.
 
 ***
 
