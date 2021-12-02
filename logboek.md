@@ -177,18 +177,81 @@ Tot slot kon ik de data die nu wel werdt geladen, gebruiken om de bar chart van 
 
 **Maandag 29 november**
 
+Vandaag kregen we 's ochtends eerst een kleine uitleg over hoe we onze app kunnen deployen, zodat deze als live versie bekenen kan worden. Hierna heb ik met Vercel meteen mijn app live gezet, aangezien deze automatisch update met commits die ik nog ga maken scheelt me dit tijd aan het eind van de week.
 
+Vervolgens heb ik een tooltip toegevoegd aan mijn bar chart (zoals bij frontend-data)
 
-* Tooltip toegevoegd
-* colorscale gefixed naar aanleiding van de feedback van Suwi tijdens het vorige vak
-* gedeployed op vercel
+```js
+const mouseOver = () => {   
+              d3.select(".tooltip")
+              .style("opacity", 1)
+            }
+
+            const mouseMove = (d, data) => {
+              const x = d.clientX
+              const y = d.clientY
+
+              d3.select(".tooltip") // select tooltip element
+                .text(data.rating.average) // show the requested data in the element 
+                .style("left", x + "px") // assign the position of the  tooltip element to the cursor
+                .style("top", y + "px")
+            }
+
+            const mouseOut = () => {
+              d3.select('.tooltip')
+              .style("opacity", 0)
+            }
+```
+Tot slot heb ik de colorscale aangepast die ik gebruik voor de bars in mijn bar chart. Bij frontend-data kreeg ik van Suwi de feedback dat hoe ik de kleuren toen gebruikte eigenlijk niks toevoegd aan de visualisatie, en dat ik zou kunnen proberen om de kleur van de bar afhankelijk te maken van de hoogte van de rating, dat heb ik vandaag gedaan met de volgende code:
+
+```js
+//colorscale
+ const color = d3.scaleSequential(d3.interpolateRgb("#85d6d6", "#2335cf"))
+ color.domain([d3.min(data, (d) => d.rating.average), d3.max(data, (d) => d.rating.average)])
+
+//rect vullen
+.attr('fill', (d) => color(d.rating.average));
+```
 
 ***
 
 **Dinsdag 30 november**
 
-* filter gefixed (niet op de manier die Angelo aanraadde)
-* feedback gegeven en ontvangen van Merlijn
+Het is vandaag de bedoeling dat we een feedbacksessie doen met een medestudent. Dit heb ik met Merlijn Bergevoet gedaan. We hebben elkaars repo's bekenen en issues aangemaakt van verbeterpunten die we bij elkaar tegenkwamen.
+
+Ontvangen feedback: [Issues mijn repo](https://github.com/Kip-Hub/frontend-applications/issues)
+* Toevoegen van code comments
+* Verwijder onnodige/ongebruikte bestanden
+* Filter werkend maken 
+* Let op leesbaarheid
+* Misschien nog react router toevoegen
+* Readme uitwerken
+
+Gegeven feedback: [Issues Merlijns repo](https://github.com/mbergevoet/frontend-applications-2021-2022/issues)
+* Een linkje werkt niet
+* Data fetchen ipv lokale json
+* Readme uitwerken
+* Tooltip toevoegen
+* Wiki updaten
+* Code comments toevoegen
+
+Ik had Angelo gevraagd hoe ik mijn filter functie kon uitwerken, want de huidige manier werkte niet. Hij zei dat ik dit of met een context of een state moest doen om data tussen componenten te delen. Hier kwam ik echter niet echt uit, dus ik heb alles in een update functie gezet, die ik vervolgens aanroep bij het filteren (zoals bij het vorige vak ook)
+
+```js
+    d3.selectAll("#filter").on("change", (e) => {
+      const selectedValue = e.target.value;
+      if (selectedValue == "alldata") {
+        update(data);
+        console.log(selectedValue);
+      } else {
+        const seasonValue = +selectedValue.split("_")[1];
+        const filtered_data = data.filter((d) => d.season === seasonValue);
+        update(filtered_data);
+        console.log(selectedValue);
+      }
+    });
+  });
+```
 
 ***
 
