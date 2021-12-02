@@ -10,3 +10,4 @@
 * [Week 2](https://github.com/Kip-Hub/frontend-applications/wiki/Logboek#week-2)
 
 ## 📚 Theory
+* [React theory](https://github.com/Kip-Hub/frontend-applications/wiki/React)
