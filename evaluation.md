@@ -1,4 +1,4 @@
-Ik heb de afgelopen 2 weken veel geleerd over React en frameworks in het algemeen (waar ik voorheen nooit mee had gewerkt). Maar ik moet zeggen dat ik React wel erg lastig vond, en nogsteeds vind. 
+Ik heb de afgelopen 2 weken veel geleerd over React en frameworks in het algemeen (waar ik voorheen nooit mee had gewerkt). Maar ik moet zeggen dat ik React wel erg lastig vond, en nogsteeds vind. Vooral het gebruik van hooks vind ik nog wel erg moeilijk.
 
 Ik heb het gevoel dat het structureren in componenten (wat juist dient om in grote projecten voor duidelijkheid en inzichtelijkehid te zorgen), bij mij juist het tegenovergestelde effect heeft. Wellicht komt dit nog met meer oefening, maar in deze 2 weken vind ik het wel pittig.
 
