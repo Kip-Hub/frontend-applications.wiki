@@ -257,8 +257,12 @@ Ik had Angelo gevraagd hoe ik mijn filter functie kon uitwerken, want de huidige
 
 **Woensdag 1 december**
 
-* college over performance
-* episode details gedeelte toegevoegd als uitbreiding
+Vannochtend hadden we een college over hoe je de performance van je website kunt monitoren in je browser, iets waar ik me eigenlijk nog nooit in had verdiept. Ik kan me voorstellen dat het erg interessant kan zijn voor grote projecten met klanten etc. maar voor de schaal van dit vak is het niet echt relevant denk ik.
+
+Verder heb ik gewerkt aan de 'toevoeging' aan de bar chart zoals ik die had bij frontend-data. Ik heb een soort tooltip element gemaakt wat details van een episode laat zien als je op de betreffende bar in de chart klikt.
+
+```js
+```
 
 ***
 
