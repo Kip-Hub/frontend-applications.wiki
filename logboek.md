@@ -262,6 +262,23 @@ Vannochtend hadden we een college over hoe je de performance van je website kunt
 Verder heb ik gewerkt aan de 'toevoeging' aan de bar chart zoals ik die had bij frontend-data. Ik heb een soort tooltip element gemaakt wat details van een episode laat zien als je op de betreffende bar in de chart klikt.
 
 ```js
+const episodeDetails = (d, data) => {
+    const x = d.clientX;
+    const y = d.clientY;
+
+    d3.select("#episodeContainer") 
+      .classed('hidden', false)
+      .style("left", x + "px") 
+      .style("top", y + "px");
+    d3.select(".episodeImage")
+      .attr('src', data.image.medium)
+    d3.select(".episodeTitle")
+      .text("S" + data.season + "E" + data.number + ": " + data.name)
+    d3.select(".episodeAirdate")
+      .text(data.airdate)
+    d3.select(".episodeSummary")
+      .text(removeTags(data.summary))
+  }
 ```
 
 ***
