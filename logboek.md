@@ -115,23 +115,69 @@ Ook heb ik het D3 voorbeeld van Angelo werkend gekregen in mijn project. De volg
 
 **Donderdag 25 november**
 
-Vandaag had ik een afspraak bij de tandarts, dus ik heb helaas het college over gemist. 
+Vannochtend was er een college over routing in react, maar ik had helaas een afspraak bij de tandarts, dus ik kon er niet bij zijn.
 
-* Nagedacht over wat ik wil toevoegen aan visualisatie (mocht ik die uberhaupt werkend krijgen in react)
-* promise verwerkt in fetch functie
+Ik heb vandaag vooral zitten denken over wat ik precies als "toevoeging" aan mijn visualisatie van frontend-data wil maken. Ik zit namelijk met het probleem dat de API die ik gebruik niet veel meer nuttige of relevante informatie heeft dan de ratings van de episodes. Het maken van een extra chart als een pie chart ofzo heeft dus weinig nut. Ik denk dat ik probeer om een detailpagina voor de afleveringen te maken die opent wanneer je op de betreffende bar in de chart klikt.
+
+Verder heb ik mijn fetch functie wéér (voor de laatste keer) aangepast. Ik kan nu de fetchdata functie aanroepen vanuit een component, en de waarde (json) die de fetch returned in een state updaten, om vervolgens de waarde in het component zelf te gebruiken. Echter werkt dit nog niet want de data komt niet op de pagina ondanks dat de fetch werkt.
+
+```js
+const FetchData = () => {
+    return new Promise(() => {
+        d3.json("https://api.tvmaze.com/shows/169/episodes")
+        .then((json) => { 
+            data = json;
+            console.log(data)
+        });
+        return data
+    })
+};
+
+
+const Content = () => {
+  const [Json, setJson] = useState(null);
+    useEffect(() => {
+      FetchData().then(data => setJson(data))
+    })
+
+    return (
+        <main className="App-content">
+        <img src={logo} className="App-logo" alt="logo" />
+        { Json[1]?.name } 
+      </main> 
+    )
+}
+```
 
 ***
 
 **Vrijdag 26 november**
 
-* College over error handling en debuggen in react + typescript
-* Async Json && fix
+Vannochtend gaf Angelo een college over error handling, debuggen en typescript. Typescript lijkt me wel nuttig om toe te passen, aangezien het me een hoop gedoe kan schelen, maar ik ben bang dat als ik allerlei dingen ga uitproberen in deze 2 weken, het vroeg of laat teveel wordt voor mij om te begrijpen. Dus voor nu skip ik typescript nog even.
+
+Verder vroeg ik Angelo even mee te kijken naar de fetch functie die ik gisteren al heb beschreven, en waarom de data niet getoond wordt. Wat bleek is dat de functie async is, en het component dus wordt gerendered voordat de data is opgehaald. Om dit op te lossen zei Angelo dat ik er enkel `Json &&` voor hoef te zetten. 
+
+```js
+const Content = () => {
+  const [Json, setJson] = useState(null);
+
+      <div>
+        <D3BarChart data={ localApi } />
+        {Json && <D3BarChart data={ Json } />}
+      </div>
+
+      </main>
+```
+
+Tot slot kon ik de data die nu wel werdt geladen, gebruiken om de bar chart van vorig vak mee te tekenen. 
 
 ***
 
 ### Week 2
 
 **Maandag 29 november**
+
+
 
 * Tooltip toegevoegd
 * colorscale gefixed naar aanleiding van de feedback van Suwi tijdens het vorige vak
@@ -154,6 +200,9 @@ Vandaag had ik een afspraak bij de tandarts, dus ik heb helaas het college over 
 ***
 
 **Donderdag 2 december**
+
+* documentatie gemaakt
+* router toegevoegd
 
 ***
 
